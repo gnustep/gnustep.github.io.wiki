@@ -1,4 +1,4 @@
-= Welcome to the GNUstep wiki!
+# Welcome to the GNUstep wiki!
 
-* What is GNUstep [here|]
-* Who uses GNUstep [here|]
+* What is GNUstep 
+* Who uses GNUstep 
