@@ -5,7 +5,7 @@
 * GNUspeech
 
 ## Current corporate uses
-* Keysight
+* Keysight (and their myriad clients)
 * Algoriddim
 * PocketGems (used to be Apportable)
 * XCOR - Defunct space plane company
