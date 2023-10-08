@@ -1,4 +1,3 @@
-# Who currently uses GNUstep (that we know of)?
 ## Other open source/free software projects
 * OpenGroupWare
 * GNUmail
