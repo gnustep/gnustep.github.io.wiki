@@ -1,12 +1,12 @@
 # GNUstep Meeting 10/14/2023
 
 ## Attendees:
-Fred
-Ivan
-Lars
-Hugo
-Riccardo
-Greg
+* Fred
+* Ivan
+* Lars
+* Hugo
+* Riccardo
+* Greg
 
 ## Notes:
 * Move over the website to the hosting
